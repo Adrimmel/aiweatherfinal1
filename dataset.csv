@@ -1,0 +1,418 @@
+text,intent
+Какая погода в Москве,weather
+погода в Москве,weather
+какая погода в Казани,weather
+узнать погоду в Сочи,weather
+погода сегодня в Питере,weather
+скажи погоду в Екатеринбурге,weather
+что с погодой в Новосибирске,weather
+какая температура в Уфе,weather
+расскажи погоду в Краснодаре,weather
+погода в Нижнем Новгороде,weather
+будет ли дождь в Москве,weather
+как погода в Самаре,weather
+покажи погоду в Омске,weather
+температура в Казани сейчас,weather
+погода на улице в Перми,weather
+прогноз на неделю в Москве,weather
+прогноз погоды в Казани,weather
+будет ли снег в Питере,weather
+ожидается ли гроза в Сочи,weather
+тепло ли в Краснодаре,weather
+холодно ли в Новосибирске,weather
+облачно ли в Москве сейчас,weather
+нужна ли куртка в Питере,weather
+можно ли идти гулять в Казани,weather
+какой ветер в Москве,weather
+давление в Санкт-Петербурге,weather
+влажность воздуха в Москве,weather
+ощущается ли холод в Екатеринбурге,weather
+что за погода в Ростове,weather
+погода в Волгограде,weather
+погода в Саратове,weather
+погода в Тюмени,weather
+погода в Томске,weather
+погода в Иркутске,weather
+погода в Хабаровске,weather
+погода в Владивостоке,weather
+погода в Мурманске,weather
+погода в Архангельске,weather
+погода в Калининграде,weather
+погода в Воронеже,weather
+погода сейчас в Москве,weather
+актуальная погода в Питере,weather
+текущая температура в Казани,weather
+что за погода сейчас на улице,weather
+узнать температуру в Москве,weather
+прогноз на завтра в Москве,weather_tomorrow
+погода завтра в Казани,weather_tomorrow
+завтра будет дождь в Питере,weather_tomorrow
+что с погодой завтра в Сочи,weather_tomorrow
+завтра тепло или холодно,weather_tomorrow
+будет ли снег завтра,weather_tomorrow
+прогноз на завтра в Краснодаре,weather_tomorrow
+завтра брать зонт в Москве,weather_tomorrow
+завтра выходить гулять,weather_tomorrow
+что ожидается завтра по погоде,weather_tomorrow
+завтра солнечно или облачно,weather_tomorrow
+какая погода будет завтра,weather_tomorrow
+завтра морозно,weather_tomorrow
+завтра потеплеет,weather_tomorrow
+завтра похолодает,weather_tomorrow
+завтра ветрено,weather_tomorrow
+какой прогноз на завтра,weather_tomorrow
+прогноз погоды на завтра,weather_tomorrow
+завтра нужна куртка,weather_tomorrow
+завтра поедем на шашлыки погода,weather_tomorrow
+завтра в Москве потеплеет,weather_tomorrow
+стоит ли завтра взять зонт,weather_tomorrow
+узнать погоду на завтра,weather_tomorrow
+что с погодой вчера в Москве,weather_yesterday
+погода вчера в Питере,weather_yesterday
+вчера какая была температура,weather_yesterday
+сколько было градусов вчера в Казани,weather_yesterday
+вчера шёл дождь в Москве,weather_yesterday
+как было вчера по погоде,weather_yesterday
+что вчера было за погода,weather_yesterday
+вчера было холодно,weather_yesterday
+вчера было тепло,weather_yesterday
+вчера снег шёл,weather_yesterday
+погода за вчерашний день,weather_yesterday
+какая погода была вчера,weather_yesterday
+вчера какая температура была,weather_yesterday
+прогноз на послезавтра,weather_future
+погода на 3 дня вперёд,weather_future
+прогноз на эту неделю,weather_future
+погода на 5 дней,weather_future
+прогноз на следующую неделю,weather_future
+на несколько дней прогноз,weather_future
+погода на ближайшие дни,weather_future
+прогноз погоды на неделю вперёд,weather_future
+погода с понедельника по пятницу,weather_future
+прогноз на выходные,weather_future
+погода в выходные,weather_future
+что с погодой в выходные,weather_future
+прогноз на субботу,weather_future
+прогноз на воскресенье,weather_future
+сколько времени,time
+который час,time
+скажи время,time
+какое сейчас время,time
+что сейчас за время,time
+сколько сейчас времени,time
+узнать время,time
+текущее время,time
+time,time
+what time is it,time
+который сейчас час,time
+скажи мне время,time
+покажи время,time
+время сейчас,time
+посмотреть время,time
+покажи текущее время,time
+который час сейчас,time
+время пожалуйста,time
+скажи часы,time
+Сколько времени,time
+хочу знать время,time
+напомни сколько времени,time
+текущий час,time
+а сколько времени,time
+Какое сегодня число,date
+какое число,date
+сегодняшняя дата,date
+какая сегодня дата,date
+скажи дату,date
+что за день сегодня,date
+какой сегодня день,date
+какое сегодня число,date
+узнать дату,date
+текущая дата,date
+date,date
+what is today date,date
+какой сейчас месяц,date
+скажи мне дату,date
+покажи дату,date
+посмотреть дату,date
+какое сегодня число по календарю,date
+который день недели,date
+какой сегодня день недели,date
+что за сегодня число,date
+какое число сегодня,date
+числа сегодня,date
+скажи какой день,date
+покажи мне дату,date
+Привет,greeting
+привет,greeting
+здравствуйте,greeting
+добрый день,greeting
+привет бот,greeting
+хай,greeting
+приветствую,greeting
+здорово,greeting
+добрый вечер,greeting
+доброе утро,greeting
+приветик,greeting
+хелло,greeting
+салют,greeting
+ку,greeting
+хай бот,greeting
+йо,greeting
+доброго времени суток,greeting
+рад тебя видеть,greeting
+приветствую тебя,greeting
+hello,greeting
+hi,greeting
+hey,greeting
+хаюшки,greeting
+хелло бот,greeting
+здравствуй,greeting
+прив,greeting
+Что ты умеешь,help
+помощь,help
+помоги,help
+справка,help
+что умеешь,help
+как пользоваться,help
+инструкция,help
+команды,help
+что ты можешь,help
+подскажи команды,help
+как работает бот,help
+список команд,help
+что делает бот,help
+помогите,help
+не понимаю,help
+help,help
+как пользоваться ботом,help
+что здесь можно делать,help
+объясни что делать,help
+покажи возможности,help
+какие функции есть,help
+что умеет программа,help
+чему ты обучен,help
+в чём твоя задача,help
+какие команды поддерживаешь,help
+что ты за программа,help
+как с тобой общаться,help
+объясни своё назначение,help
+Как дела,smalltalk
+как дела,smalltalk
+как ты,smalltalk
+ты как,smalltalk
+всё нормально,smalltalk
+как жизнь,smalltalk
+что нового,smalltalk
+как настроение,smalltalk
+чем занимаешься,smalltalk
+как ты себя чувствуешь,smalltalk
+ты живой,smalltalk
+ты умный,smalltalk
+ты классный,smalltalk
+расскажи что нибудь,smalltalk
+поговори со мной,smalltalk
+скучно,smalltalk
+развлеки меня,smalltalk
+скажи что нибудь интересное,smalltalk
+что думаешь,smalltalk
+ты настоящий,smalltalk
+ты робот,smalltalk
+ты искусственный интеллект,smalltalk
+ты человек,smalltalk
+как поживаешь,smalltalk
+что у тебя нового,smalltalk
+расскажи о себе,smalltalk
+кто ты такой,smalltalk
+ты бот,smalltalk
+пообщайся со мной,smalltalk
+что у тебя за настроение,smalltalk
+пока,goodbye
+до свидания,goodbye
+выход,goodbye
+выйти,goodbye
+quit,goodbye
+exit,goodbye
+до встречи,goodbye
+покеда,goodbye
+бывай,goodbye
+увидимся,goodbye
+пока пока,goodbye
+прощай,goodbye
+всего доброго,goodbye
+закрыть,goodbye
+завершить,goodbye
+счастливо,goodbye
+удачи,goodbye
+всего хорошего,goodbye
+до скорого,goodbye
+пока бот,goodbye
+досвидос,goodbye
+cya,goodbye
+bye,goodbye
+выйти из программы,goodbye
+завершить работу,goodbye
+статистика,stats
+покажи статистику,stats
+популярные города,stats
+какие города популярны,stats
+топ городов,stats
+рейтинг запросов,stats
+сколько запросов,stats
+покажи рейтинг,stats
+статистика запросов,stats
+какой город чаще всего спрашивают,stats
+популярность городов,stats
+топ запросов,stats
+посмотреть статистику,stats
+вывести статистику,stats
+статы,stats
+рейтинг городов,stats
+самые популярные запросы,stats
+аналитика,stats
+мой рейтинг,stats
+сколько раз спрашивали,stats
+история,history
+последние запросы,history
+покажи историю,history
+что спрашивали,history
+история запросов,history
+последние поиски,history
+что я спрашивал,history
+мои запросы,history
+посмотреть историю,history
+покажи последние запросы,history
+недавние запросы,history
+лог запросов,history
+что было до этого,history
+предыдущие запросы,history
+история поиска,history
+мои предыдущие запросы,history
+что недавно спрашивал,history
+вернуться к последнему запросу,history
+посмотреть лог,history
+показать историю,history
+расскажи анекдот,joke
+анекдот,joke
+расскажи шутку,joke
+пошути,joke
+рассмеши меня,joke
+что то смешное,joke
+смешное,joke
+шутку пожалуйста,joke
+анекдот пожалуйста,joke
+хочу анекдот,joke
+давай анекдот,joke
+смеши,joke
+развесели меня,joke
+смешное что нибудь,joke
+хочу посмеяться,joke
+давай посмеёмся,joke
+шутка,joke
+весёлое что нибудь,joke
+что нибудь смешное,joke
+можешь пошутить,joke
+умеешь шутить,joke
+давай шутку,joke
+хочу улыбнуться,joke
+подними настроение,joke
+смешной анекдот,joke
+коротко и смешно,joke
+расскажи что нибудь смешное,joke
+ну рассмеши,joke
+joke,joke
+funny,joke
+вчерашняя погода в Москве,weather_yesterday
+какой был ветер вчера,weather_yesterday
+вчера было ясно или облачно,weather_yesterday
+вчерашняя температура в Сочи,weather_yesterday
+погода за вчера в Екатеринбурге,weather_yesterday
+вчера шёл снег в Новосибирске,weather_yesterday
+насколько тепло было вчера в Самаре,weather_yesterday
+что было с погодой вчера в Ростове,weather_yesterday
+какой была погода вчера вечером,weather_yesterday
+вчера было минус сколько градусов,weather_yesterday
+какая температура была вчера утром,weather_yesterday
+погода вчера ночью в Новосибирске,weather_yesterday
+вчерашние данные о погоде,weather_yesterday
+погода в прошлый день в Казани,weather_yesterday
+за прошлый день какая была погода,weather_yesterday
+вчера была гроза в Москве,weather_yesterday
+прошлой ночью какая температура была,weather_yesterday
+погода на неделю вперёд в Москве,weather_future
+прогноз на ближайшие 7 дней,weather_future
+что с погодой на несколько дней,weather_future
+прогноз на следующие дни,weather_future
+погода на 10 дней в Питере,weather_future
+прогноз на 7 дней в Новосибирске,weather_future
+покажи прогноз на неделю,weather_future
+погода на субботу и воскресенье,weather_future
+прогноз на грядущие выходные в Самаре,weather_future
+погода на следующей неделе в Казани,weather_future
+расскажи прогноз на 3 дня,weather_future
+прогноз на пятницу в Екатеринбурге,weather_future
+погода до конца недели,weather_future
+что с погодой в ближайшие дни в Сочи,weather_future
+прогноз на ближайшие выходные,weather_future
+дайте прогноз на 5 дней вперёд,weather_future
+какая погода будет завтра в Самаре,weather_tomorrow
+завтра будет тепло в Сочи,weather_tomorrow
+прогноз на завтра в Екатеринбурге,weather_tomorrow
+завтра снег или дождь,weather_tomorrow
+ожидается ли дождь завтра в Москве,weather_tomorrow
+стоит ли брать зонт завтра,weather_tomorrow
+что с погодой завтра в Новосибирске,weather_tomorrow
+сколько градусов завтра в Казани,weather_tomorrow
+утром завтра тепло в Питере,weather_tomorrow
+какая погода сейчас в Москве,weather
+температура воздуха в Казани,weather
+есть ли осадки в Екатеринбурге,weather
+облачно ли в Сочи сегодня,weather
+сейчас холодно в Новосибирске,weather
+нужна ли куртка сегодня в Москве,weather
+сколько градусов сейчас на улице в Питере,weather
+ветрено ли сегодня в Самаре,weather
+сегодня идёт дождь в Ростове,weather
+будет ли заморозок сегодня ночью,weather
+хочу услышать анекдот,joke
+давай пошути,joke
+поднять настроение,joke
+рассмеши меня пожалуйста,joke
+расскажи что-нибудь смешное,joke
+знаешь смешные истории,joke
+одну шутку пожалуйста,joke
+юмор есть,joke
+funny story,joke
+tell me a joke,joke
+ты мне нравишься,smalltalk
+что ты такое,smalltalk
+расскажи о себе что-нибудь,smalltalk
+yo,greeting
+алло,greeting
+ну всё пока,goodbye
+спасибо пока,goodbye
+ладно пока,goodbye
+до завтра,goodbye
+спокойной ночи,goodbye
+ухожу,goodbye
+как тобой пользоваться,help
+что умеет бот,help
+перечисли команды,help
+с чего начать,help
+подскажи что можно спросить,help
+сейчас сколько времени,time
+какое сейчас время суток,time
+уже вечер,time
+время покажи,time
+сегодня какое число,date
+какой день недели сегодня,date
+сегодня пятница,date
+какой год,date
+какие города я спрашивал чаще,stats
+покажи рейтинг запросов,stats
+сколько раз я спрашивал про Москву,stats
+аналитика по запросам,stats
+что я спрашивал раньше,history
+покажи мои прошлые запросы,history
+история чата,history
+список моих вопросов,history
+что я раньше искал,history
